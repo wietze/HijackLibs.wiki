@@ -4,7 +4,8 @@
 [Hijack Execution Flow: DLL Search Order Hijacking](https://attack.mitre.org/techniques/T1574/001/) - MITRE  
 [Hijack Execution Flow: DLL Side-Loading](https://attack.mitre.org/techniques/T1574/002/) - MITRE  
 [DLL hijacking attacks revisited](https://resources.infosecinstitute.com/topic/dll-hijacking-attacks-revisited/)  
-[Hijacking DLLs in Windows](https://wietze.github.io/blog/hijacking-dlls-in-windows)
+[Hijacking DLLs in Windows](https://wietze.github.io/blog/hijacking-dlls-in-windows)  
+[Save the Environment (Variable): Hijacking DLLs in Windows with a minimal footprint](https://www.wietzebeukema.nl/blog/save-the-environment-variables)
 
 ## Similar/related projects
 [monoxgas/Koppeling](https://github.com/monoxgas/Koppeling): Adaptive DLL hijacking / dynamic export forwarding  
