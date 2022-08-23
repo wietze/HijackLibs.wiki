@@ -10,6 +10,7 @@
 ## Similar/related projects
 [monoxgas/Koppeling](https://github.com/monoxgas/Koppeling): Adaptive DLL hijacking / dynamic export forwarding  
 [threatexpress/metatwin](https://github.com/threatexpress/metatwin): File resource cloner - metadata, including digital signature, is extracted from one file and injected into another  
+[Sh0ckFR/DLLirant](https://github.com/Sh0ckFR/DLLirant): DLLirant is a tool to automatize the DLL Hijacking researches on a specified binary  
 [wietze/windows-dll-hijacking](https://github.com/wietze/windows-dll-hijacking): Project for identifying executables and DLLs vulnerable to DLL Side-loading  
 [wietze/windows-env-dll-hijacking](https://github.com/wietze/windows-dll-hijacking): Project for identifying executables and DLLs vulnerable to environment-variable based DLL hijacking  
 
